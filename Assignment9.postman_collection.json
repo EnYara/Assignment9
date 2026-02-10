@@ -1,0 +1,515 @@
+{
+  "info": {
+    "_postman_id": "441746ae-fbae-4070-b019-4d089fe497dd",
+    "name": "Assignment9",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "47861522",
+    "_collection_link": "https://go.postman.co/collection/47861522-441746ae-fbae-4070-b019-4d089fe497dd?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "AddUser_Signup",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Yara\",\r\n  \"email\": \"yaraa@test.com\",\r\n  \"password\": \"123456\",\r\n  \"phone\": \"01012345678\",\r\n  \"age\": 22\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/users/signup",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "users",
+            "signup"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Login_User",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"email\": \"yaraa@test.com\",\r\n  \"password\": \"123456\"\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/users/login",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "users",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get_User_Data",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "token",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/users",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "users"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update_User",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "token",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Yara Yasser\",\r\n  \"age\": 23\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/users",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "users"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Delete_User",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "token",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"email\": \"yara@test.com\",\r\n  \"password\": \"123456\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/users",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "users"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Create_Note",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "token",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"First Note\",\r\n  \"content\": \"My first note content\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/notes",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "notes"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update_Note_By_Id",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "token",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"Updated Title\"\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/notes/{noteId}",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "notes",
+            "{noteId}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Replace_Note",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "token",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OThiYjU5MGYwNTIxMGNhNDQyYmIzYTUiLCJpYXQiOjE3NzA3NjM2NzcsImV4cCI6MTc3MDc2NzI3N30.NXVoYCF9MkLr31QeenLyQYzU0-hzUZEKmWH2N7PJlMM",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/notes/replace/{noteId}",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "notes",
+            "replace",
+            "{noteId}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update_All_Notes_Titles",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "token",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OThiYjU5MGYwNTIxMGNhNDQyYmIzYTUiLCJpYXQiOjE3NzA3NjM2NzcsImV4cCI6MTc3MDc2NzI3N30.NXVoYCF9MkLr31QeenLyQYzU0-hzUZEKmWH2N7PJlMM",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"Same Title For All\"\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/notes/all",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "notes",
+            "all"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Delete_Note_By_Id",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "token",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/notes/{noteId}",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "notes",
+            "{noteId}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get_Notes_Paginate_Sort",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "token",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OThiYjU5MGYwNTIxMGNhNDQyYmIzYTUiLCJpYXQiOjE3NzA3NjM2NzcsImV4cCI6MTc3MDc2NzI3N30.NXVoYCF9MkLr31QeenLyQYzU0-hzUZEKmWH2N7PJlMM",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/notes/paginate-sort?page=1&limit=3",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "notes",
+            "paginate-sort"
+          ],
+          "query": [
+            {
+              "key": "page",
+              "value": "1"
+            },
+            {
+              "key": "limit",
+              "value": "3"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get_Note_By_Id",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "token",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/notes/{noteId}?=",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "notes",
+            "{noteId}"
+          ],
+          "query": [
+            {
+              "key": "",
+              "value": "",
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get_Note_By_Content",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "token",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OThiYjU5MGYwNTIxMGNhNDQyYmIzYTUiLCJpYXQiOjE3NzA3NjM2NzcsImV4cCI6MTc3MDc2NzI3N30.NXVoYCF9MkLr31QeenLyQYzU0-hzUZEKmWH2N7PJlMM",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/notes/note-by-content?content=My first note content",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "notes",
+            "note-by-content"
+          ],
+          "query": [
+            {
+              "key": "content",
+              "value": "My first note content"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get_Notes_With_User",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "token",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OThiYjU5MGYwNTIxMGNhNDQyYmIzYTUiLCJpYXQiOjE3NzA3NjM2NzcsImV4cCI6MTc3MDc2NzI3N30.NXVoYCF9MkLr31QeenLyQYzU0-hzUZEKmWH2N7PJlMM",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/notes/note-with-user",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "notes",
+            "note-with-user"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Aggregate_Notes_With_User",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "token",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OThiYjU5MGYwNTIxMGNhNDQyYmIzYTUiLCJpYXQiOjE3NzA3NjM2NzcsImV4cCI6MTc3MDc2NzI3N30.NXVoYCF9MkLr31QeenLyQYzU0-hzUZEKmWH2N7PJlMM",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/notes/aggregate?title=Note",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "notes",
+            "aggregate"
+          ],
+          "query": [
+            {
+              "key": "title",
+              "value": "Note"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Delete_All_Notes",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "token",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OThiYjU5MGYwNTIxMGNhNDQyYmIzYTUiLCJpYXQiOjE3NzA3NjM2NzcsImV4cCI6MTc3MDc2NzI3N30.NXVoYCF9MkLr31QeenLyQYzU0-hzUZEKmWH2N7PJlMM",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/notes",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "notes"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
